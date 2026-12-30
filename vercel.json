@@ -11,7 +11,7 @@
       ]
     },
     {
-      "source": "/images/(.*)",
+      "source": "/home_new/images/(.*)",
       "headers": [
         {
           "key": "Cache-Control",

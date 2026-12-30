@@ -13,7 +13,7 @@
         "OpenCV",
         "FastAPI"
       ],
-      "image": "/images/projects/visual-inspection.webp",
+      "image": "/home_new/images/projects/visual-inspection.webp",
       "disclaimer": "Demonstration project. Not presented as a client engagement."
     },
     {
@@ -29,7 +29,7 @@
         "Embeddings",
         "Clustering"
       ],
-      "image": "/images/projects/literature-clustering.webp",
+      "image": "/home_new/images/projects/literature-clustering.webp",
       "disclaimer": "Demonstration project. Not presented as a client engagement."
     },
     {
@@ -44,7 +44,7 @@
         "PostgreSQL",
         "REST API"
       ],
-      "image": "/images/projects/research-workflow.webp",
+      "image": "/home_new/images/projects/research-workflow.webp",
       "disclaimer": "Demonstration project. Not presented as a client engagement."
     },
     {
@@ -59,7 +59,7 @@
         "NumPy",
         "Testing"
       ],
-      "image": "/images/projects/benchmark.webp",
+      "image": "/home_new/images/projects/benchmark.webp",
       "disclaimer": "Demonstration project. Not presented as a client engagement."
     },
     {
@@ -75,7 +75,7 @@
         "Plotly",
         "Statistics"
       ],
-      "image": "/images/projects/analytics.webp",
+      "image": "/home_new/images/projects/analytics.webp",
       "disclaimer": "Demonstration project. Not presented as a client engagement."
     }
   ]

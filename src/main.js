@@ -11,7 +11,7 @@ const esc = (v = '') =>
   }[c]));
 
 const readJson = async name => {
-  const r = await fetch(`/data/${name}.json`);
+  const r = await fetch(`/home_new/data/${name}.json`);
   if (!r.ok) throw new Error(`Unable to load ${name}.json`);
   return r.json();
 };
@@ -95,7 +95,7 @@ function renderProjects(filter = 'All') {
   $('#projects-grid').innerHTML = shown.map(x => `
     <article class="project-card">
       <img
-        src="${esc(x.image || '/images/general/og-cover.webp')}"
+        src="${esc(x.image || '/home_new/images/general/og-cover.webp')}"
         alt="${esc(x.title)} project illustration"
         loading="lazy"
         width="900"
